@@ -1,0 +1,20 @@
+[
+  {
+    "name": "valid login",
+    "username": "admin",
+    "password": "1234",
+    "expected": "success"
+  },
+  {
+    "name": "invalid login",
+    "username": "wronguser",
+    "password": "wrongpass",
+    "expected": "failure"
+  },
+  {
+    "name": "empty username",
+    "username": "",
+    "password": "1234",
+    "expected": "failure"
+  }
+]

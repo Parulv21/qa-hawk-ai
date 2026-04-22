@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QA Login Lab</title>
+</head>
+<body>
+
+<h2>Login</h2>
+
+<label>Username</label><br>
+<input id="username" /><br><br>
+
+<label>Password</label><br>
+<input id="password" type="password" /><br><br>
+
+<button id="loginBtn" onclick="login()">Login</button>
+
+<p id="message"></p>
+
+<script>
+function login() {
+    const user = document.getElementById("username").value;
+    const pass = document.getElementById("password").value;
+    const message = document.getElementById("message");
+
+    if (!user || !pass) {
+        message.innerText = "Fields required";
+        return;
+    }
+
+    message.innerText = "Authenticating...";
+
+    setTimeout(() => {
+        if (user === "admin" && pass === "1234") {
+            message.innerText = "Login successful";
+            window.location.href = "./dashboard.html";
+        } else {
+            message.innerText = "Invalid credentials";
+        }
+    }, 1200);
+}
+</script>
+
+</body>
+</html>
